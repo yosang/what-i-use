@@ -16,7 +16,8 @@ Applications and configurations.
 - [YubiKey](https://www.yubico.com/no/product/yubikey-5-series/yubikey-5c-nfc/) - Physical key for another extra layer of security
 - [pup](https://github.com/ericchiang/pup) - HTML parser for extracting specific elements of pages using [CSS selectors](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Basic_selectors).
 - glow - visualize markdown in the cli
-- pandoc - convert documents (i.e pandoc myfile.md -o myfile.html)
+- pandoc to html - convert documents (i.e pandoc myfile.md -o myfile.html)
+- pandoc to pdf - convert md to pdf `pandoc input.md -o output.pdf --pdf-engine=weasyprint` (needs weasyprint)
 - [md-toc](https://pypi.org/project/md-toc/2.0.0/#description) - generate table of contents from any md files
     - install with pip install md-toc
     - usage: `md_toc github readme.md`
